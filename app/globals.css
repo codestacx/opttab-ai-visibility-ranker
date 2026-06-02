@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #111118;
+  --bg-tertiary: #1a1a24;
+  --border-subtle: #1e1e2e;
+  --border-default: #2a2a3e;
+  --accent-primary: #6c6fff;
+  --accent-success: #00d4aa;
+  --accent-warning: #ffb547;
+  --accent-danger: #ff4d6a;
+  --text-primary: #f0f0fa;
+  --text-secondary: #8888aa;
+  --text-tertiary: #55556a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg-primary);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(108, 111, 255, 0.14), transparent 32rem),
+    linear-gradient(180deg, #0a0a0f 0%, #0d0d14 48%, #09090d 100%);
+  color: var(--text-primary);
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #26263a;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #373755;
+}
